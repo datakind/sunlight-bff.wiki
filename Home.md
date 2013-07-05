@@ -1,1 +1,3 @@
-Welcome to the sunlight-bff wiki!
+# Home
+# Resources
+# Installing
