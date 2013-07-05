@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **Avenues of Influence**
+> [Wiki](Home) ▸ [[Influence & Legislative Events]] ▸ **Avenues of Influence**
 
 * [[Lobbying Contribution|Lobbying Contributions]]
 * [[Campaign Contribution|Campaign Contributions]]
