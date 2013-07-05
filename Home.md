@@ -3,6 +3,6 @@
 The sunlight BFF project is a collection of resources for mapping the relationship between legislators and industries
 
 ## Resources
-*[[Avenues of Influence]]
-*[[Legislative Actions]]
+* [[Avenues of Influence]]
+* [[Legislative Actions]]
 ## Installing
