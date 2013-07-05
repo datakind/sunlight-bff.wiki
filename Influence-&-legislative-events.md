@@ -14,7 +14,7 @@
 * [[Vote|Votes]]
 * [[Committee Assignment]]
 
-### Metadata
+### [[Metadata]]
 * [[PAP/CRP Crosswalk]]
 * [[PAP Bills]]
 * [[Legislator Info]]
