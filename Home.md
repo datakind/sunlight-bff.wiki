@@ -4,8 +4,6 @@ The sunlight BFF project is a collection of resources for mapping the relationsh
 
 ## Resources
 * [[Influence & Legislative Events]]
-* [[Avenues of Influence]]
-* [[Legislative Actions]]
 * [[Methodological Issues]]
 
 ## Installing
