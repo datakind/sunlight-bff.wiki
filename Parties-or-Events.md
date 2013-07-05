@@ -1,0 +1,1 @@
+> [Wiki](Home) ▸ [[Avenues of Influence]] ▸ **Parties or Events**
