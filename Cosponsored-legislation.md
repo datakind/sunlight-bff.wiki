@@ -1,1 +1,1 @@
-> [Wiki](Home) ▸ [[Legislative Actions]] ▸ **Coponsored Legislation**
+> [Wiki](Home) ▸ [[Legislative Actions]] ▸ **Cosponsored Legislation**
