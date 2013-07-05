@@ -1,3 +1,2 @@
-# Home
-# Resources
-# Installing
+##  Resources
+## Installing
