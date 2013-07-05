@@ -1,7 +1,7 @@
 > [Wiki](Home) ▸ **Legislative Actions**
 
-### Sponsor Legislation
-### Cosponsor Legislation
-### Floor Speech
-### Vote
-### Committee Assignment
+### [[Sponsor Legislation|Sponsored Legislation]]
+### [[Cosponsor Legislation|Cosponsored Legislation]]
+### [[Floor Speech]]
+### [[Vote|Votes]]
+### [[Committee Assignment]]
