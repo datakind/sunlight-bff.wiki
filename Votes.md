@@ -1,1 +1,9 @@
 > [Wiki](Home) ▸ [[Legislative Actions]] ▸ **Vote**
+
+### Info
+
+### Data
+* Source api : [Sunlight Congress API](http://sunlightlabs.github.io/congress/index.html)
+* Endpoint documentation: http://sunlightlabs.github.io/congress/votes.html
+* requires api key?: Yes, requires a [Sunlight API key](http://sunlightfoundation.com/api/)
+* endpoint used in BFF scripts: 'http://congress.api.sunlightfoundation.com/votes?&fields=bill,voters.BIOGUIDE_ID,voted_at&per_page=50&apikey=API_KEY
