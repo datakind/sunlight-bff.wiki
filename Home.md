@@ -6,5 +6,6 @@ The sunlight BFF project is a collection of resources for mapping the relationsh
 * [[Introduction]]
 * [[Influence & Legislative Events]]
 * [[Methodological Issues]]
+* [[API Documentation]]
 
 ## Installing
