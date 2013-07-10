@@ -10,9 +10,9 @@ Campaign contribution data comes from the [Sunlight Influence Explorer API](http
 * endpoint used in BFF scripts: http://transparencydata.com/api/1.0/contributions.json?apikey=API_KEY&recipient_ft=LEGISLATOR_NAME&cycle=CYCLE
 * Required Credits:
 
-## schema
+### schema
 
-```js
+```json
 {
    "contributor_category_order":"K01",
    "contributor_category_industry":"LAWYERS/LAWFIRMS",
