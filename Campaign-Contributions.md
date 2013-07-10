@@ -11,6 +11,7 @@ Campaign contribution data comes from the [Sunlight Influence Explorer API](http
 * Required Credits:
 
 ### schema
+Example of the fields and format of data returned from a BFF download:
 
 ```json
 {
