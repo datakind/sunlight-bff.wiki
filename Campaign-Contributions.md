@@ -1,7 +1,7 @@
 > [Wiki](Home) ▸ [[Avenues of Influence]] ▸ **Campaign Contributions**
 
 ### Event Information
-Campaign contribution data comes from the [Sunlight Influence Explorer API](http://data.influenceexplorer.com/docs), which in turn gets the data from [OpenSecrets](http://www.opensecrets.org/resources/create/data_doc.php), which in turn gets it from the [Federal Election Commission](http://www.fec.gov/data/).  
+Campaign contribution data comes from the [Sunlight Influence Explorer API](http://data.influenceexplorer.com/docs), which in turn gets the data from [OpenSecrets](http://www.opensecrets.org/resources/create/data_doc.php), which in turn gets it from the [Federal Election Commission](http://www.fec.gov/data/).  Campaign contribution disclosures are required by a number of [federal laws](http://www.fec.gov/law/feca/feca.shtml).
 
 ### Event Data
 * Source api : [Sunlight Influence Explorer API](http://data.influenceexplorer.com/docs)
