@@ -9,3 +9,6 @@ The OpenSecrets personal finance database contains information about agreements,
 * requires account?: Yes, [MyOpenSecrets Account](http://www.opensecrets.org/myos/index.php)
 * endpoint used in BFF scripts: NA
 * Required Credits: http://www.opensecrets.org/MyOS/credit.php
+
+### Schema
+Note: Personal Finance data is not currently incorporated into the Legislator Events timeline. When it is, the schema will be documented here.
