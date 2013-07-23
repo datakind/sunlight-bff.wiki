@@ -12,8 +12,8 @@ Information about contribution limits and the history of campaign finance legisl
 * endpoint used in BFF scripts: http://transparencydata.com/api/1.0/contributions.json?apikey=API_KEY&recipient_ft=LEGISLATOR_NAME&cycle=CYCLE
 * Required Credits:
 
-### BFF Schema
-Example of the fields and format of data returned from a BFF download:
+### Timeline Schema
+Example of the fields and format of data returned from a Timeline download:
 
 ```json
 {
