@@ -3,7 +3,12 @@
 ### Event Information
 The campaign contribution data used in the timeline comes from the [Sunlight Influence Explorer API](http://data.influenceexplorer.com/docs).  This data is taken from [OpenSecrets](http://www.opensecrets.org/resources/create/data_doc.php), which in turn gets it from the [Federal Election Commission](http://www.fec.gov/data/).  Campaign contribution disclosures are required by a number of [federal laws](http://www.fec.gov/law/feca/feca.shtml).
 
+2013-2014 contribution limits are as follows:
+![campaign contribution limits ](http://s17.postimg.org/qvsu65dn3/contribution_limits.png)
+
 Information about contribution limits and the history of campaign finance legislation can be found [here](http://www.fec.gov/pages/brochures/fecfeca.shtml) and [here](http://www.fec.gov/info/appfour.htm). 
+
+
 
 ### Event Data
 * Source api : [Sunlight Influence Explorer API](http://data.influenceexplorer.com/docs)
