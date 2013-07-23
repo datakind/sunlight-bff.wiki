@@ -1,6 +1,7 @@
 > [Wiki](Home) ▸ [[Legislative Actions]] ▸ **Sponsored Legislation**
 
 ### Info
+Sponsored legislation data is taken from the [Govtrack API](http://www.govtrack.us/developers/api), which pulls data from [THOMAS](http://thomas.loc.gov/home/thomas.php).  
 
 ### Data
 * Source api: [Govtrack API](http://www.govtrack.us/developers/api)
