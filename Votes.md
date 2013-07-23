@@ -1,6 +1,7 @@
 > [Wiki](Home) ▸ [[Legislative Actions]] ▸ **Vote**
 
 ### Info
+Vote data is taken from the [Sunlight Congress API](http://sunlightlabs.github.io/congress/index.html) which .  
 
 ### Data
 * Source api : [Sunlight Congress API](http://sunlightlabs.github.io/congress/index.html)
