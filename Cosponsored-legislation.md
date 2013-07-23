@@ -1,6 +1,8 @@
 > [Wiki](Home) ▸ [[Legislative Actions]] ▸ **Cosponsored Legislation**
 
 ### Info
+Cosponsored legislation data comes from the [Sunlight Congress API](http://sunlightlabs.github.io/congress/index.html).  The Sunlight data is collected by scrapers hosted at [UnitedStates Github repo](https://github.com/unitedstates/congress).
+
 
 ### Data
 * Source api : [Sunlight Congress API](http://sunlightlabs.github.io/congress/index.html)
