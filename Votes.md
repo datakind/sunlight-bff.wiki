@@ -1,7 +1,7 @@
 > [Wiki](Home) ▸ [[Legislative Actions]] ▸ **Vote**
 
 ### Info
-Vote data is taken from the [Sunlight Congress API](http://sunlightlabs.github.io/congress/index.html) which .  
+Vote data is taken from the [Sunlight Congress API](http://sunlightlabs.github.io/congress/index.html).  The Sunlight data is collected by scrapers hosted at [UnitedStates Github repo](https://github.com/unitedstates/congress), which pulls all of the data from THOMAS.
 
 ### Data
 * Source api : [Sunlight Congress API](http://sunlightlabs.github.io/congress/index.html)
