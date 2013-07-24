@@ -8,7 +8,7 @@ Tasks are executed by passing the task name to the run script along with any req
 ./run TASK_NAME --OPTIONS
 ```
 
-Additional task can be added by simply by creating new modules in the task folder.  They do, however, need to have a run method to be executable by the run script.  Options are passed into the run method as a python dict.
+Additional task can be added by simply by creating new modules in the tasks folder.  They do, however, need to have a run method to be executable by the run script.  Options are passed into the run method as a python dict.
 
 There are three available tasks:
 ##### List Legislators  
@@ -19,7 +19,7 @@ Lists the events available to include in the legislator objects.  Requires no op
 
 ##### Legislator Events
 The main task which creates the legislator JSON.  Takes a ```--legislator="LEGISLATOR_NAME"```
-option.  The legislator name must match the name in the legislators yaml, so if an error is returned use the List Legislators task.   
+option.  The legislator name must match the name in the legislators yaml, so if an error is returned use the List Legislators task to find the name of the desired legislator.   
 
 The Legislator Events module is essentially a single, large class with methods for adding the different legislator events.  There is one additional method to used determine which of legislator-event data-gathering methods are called.
 
