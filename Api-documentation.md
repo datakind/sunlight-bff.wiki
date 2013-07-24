@@ -16,6 +16,6 @@ Lists the current legislators available for creating data objects
 Lists the events available to include in the legislator objects 
 
 ##### Legislator Events
-The main task which creates the 
-* legislator events 
+The main task which creates the legislator JSON.  Takes a ```bash --legislator="LEGISLATOR_NAME"``` flag.  Names.  The legislator name must match the name in the legislators yaml, so if an error is returned use the List Legislators task.   
 
+Additional task can be added by simply by creating new modules in the task folder.  They do, however, need to have a run method to be executable by the run script.  
