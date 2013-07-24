@@ -10,6 +10,3 @@ To date, there are two pieces of software/analysis tools (the first of which cur
 |![](http://s10.postimg.org/i2r74gztx/users.png)  |![](http://s10.postimg.org/cc10qqrtx/database.png)  |![](http://s12.postimg.org/tmcvfdi5l/help.png)  |
 | [[Influence & Legislative Events]]     | [[Methodological Issues]]    |  [[API Documentation]] |
 | A growing collection of metrics and metadata for influence and politics | Discussions of methods for objectively measuring influence  | Full documentation for tool code, issues and intentions |
-
-
-## Installing
