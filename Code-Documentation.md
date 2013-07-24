@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **API Documentation**
+> [Wiki](Home) ▸ **Code Documentation**
 
 ## Legislator Events
 The Legislator Events tools are a small collection of script that allow users to execute a number of tasks for creating JSON objects containing data about all of the legislative actions taken by a given legislator.  This data is the then consumed by the timeline to visualize these actions.  
