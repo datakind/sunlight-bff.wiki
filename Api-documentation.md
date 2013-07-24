@@ -23,7 +23,7 @@ option.  The legislator name must match the name in the legislators yaml, so if 
 
 The Legislator Events module is essentially a single, large class with methods for adding the different legislator events.  There is one additional method to used determine which of legislator-event data-gathering methods are called.
 
-For example, the class contains an 'add_terms' method
+For example, the class contains an 'add_terms' method, which creates events for each time a legislator was elected to office for a new term.
 ```python
     def add_terms(self):
         """ add selected legislators terms to the events object"""
@@ -39,3 +39,21 @@ For example, the class contains an 'add_terms' method
             }
             self.legis_list.append(cong_sess)
 ```
+Term data is added to the final JSON when this method is called by the 'create_object' method.
+```
+    def create_object(self):
+        for event in self.events:
+            event()
+```
+
+To add more data to the final json object, simply add the method which pulls in the data and formats the event to the class, and add the methods name to the events list in the class' init function.  
+```python
+   self.events = [
+        self.add_terms,
+        self.add_sponsored_bills, self.add_parties,
+        self.add_cosponsored_bills, self.add_committee_memberships,
+        self.add_campaign_contributions, self.add_speeches,
+        self.add_votes
+    ]
+```
+
