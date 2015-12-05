@@ -1,7 +1,7 @@
 > [Wiki](Home) ▸ **Code Documentation**
 
 ## Legislator Events
-The Legislator Events tools are a small collection of script that allow users to execute a number of tasks for creating JSON objects containing data about all of the legislative actions taken by a given legislator.  This data is the then consumed by the timeline to visualize these actions.  
+The Legislator Events tools are a small collection of scripts that allow users to execute a number of tasks for creating JSON objects containing data about all of the legislative actions taken by a given legislator.  This data is the then consumed by the timeline to visualize these actions.  
 
 Tasks are executed by passing the task name to the run script along with any required options
 ```bash
@@ -12,7 +12,7 @@ Additional task can be added by simply by creating new modules in the tasks fold
 
 There are three available tasks:
 ##### List Legislators  
-Lists the current legislators available for creating data objects.  Takes a ```--chamber="CHAMBER"``` option.  Chambers are either 'house' or 'senate.
+Lists the current legislators available for creating data objects.  Takes a ```--chamber="CHAMBER"``` option.  Chambers are either 'house' or 'senate'.
 
 ##### List Events
 Lists the events available to include in the legislator objects.  Requires no options
@@ -21,7 +21,7 @@ Lists the events available to include in the legislator objects.  Requires no op
 The main task which creates the legislator JSON.  Takes a ```--legislator="LEGISLATOR_NAME"```
 option.  The legislator name must match the name in the legislators yaml, so if an error is returned use the List Legislators task to find the name of the desired legislator.   
 
-The Legislator Events module is essentially a single, large class with methods for adding the different legislator events.  There is one additional method to used determine which of legislator-event data-gathering methods are called.
+The Legislator Events module is essentially a single, large class with methods for adding the different legislator events.  There is one additional method used determine which of legislator-event data-gathering methods are called.
 
 For example, the class contains an 'add_terms' method, which creates events for each time a legislator was elected to office for a new term.
 ```python
